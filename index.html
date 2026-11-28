@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HARISH GOWDA</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@700;800&display=swap" rel="stylesheet">
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '1116050738089226');
+fbq('track', 'PageView');
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1116050738089226&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #f7f9fc;
+    color: #172033;
+    font-family: 'Inter', sans-serif;
+}
+
+.topbar {
+    height: 58px;
+    background: #fff;
+    border-bottom: 1px solid #e8edf3;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    gap: 10px;
+}
+
+.topbar img {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+}
+
+.brand {
+    font-family: 'Noto Serif Devanagari', serif;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.hero {
+    max-width: 430px;
+    margin: auto;
+    padding: 44px 20px 32px;
+    text-align: center;
+    background: radial-gradient(ellipse at 50% 8%, #e4edff, #f7f9fc 52%);
+}
+
+.main-logo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid white;
+    object-fit: cover;
+    margin-bottom: 22px;
+    box-shadow: 0 2px 10px #17203320;
+}
+
+h1 {
+    font-family: 'Noto Serif Devanagari', serif;
+    font-size: 25px;
+    margin: 0 0 18px;
+    font-weight: 800;
+}
+
+.subtitle {
+    font-size: 15px;
+    color: #657080;
+    margin-bottom: 32px;
+}
+
+.cta {
+    height: 56px;
+    width: 100%;
+    border-radius: 999px;
+    background: #0865ed;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    box-shadow: 0 10px 20px #0865ed35;
+}
+
+.telegram {
+    width: 20px;
+    height: 20px;
+    background: white;
+    color: #0865ed;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+}
+
+.under-cta {
+    font-size: 11px;
+    color: #8a94a3;
+    margin: 13px 0 10px;
+}
+
+.fineprint {
+    font-size: 10px;
+    color: #b2bac5;
+    font-style: italic;
+    line-height: 1.5;
+    margin-bottom: 31px;
+}
+
+.stats {
+    background: white;
+    border: 1px solid #e5eaf0;
+    border-radius: 16px;
+    padding: 20px 12px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-bottom: 42px;
+}
+
+.stat strong {
+    display: block;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.stat span {
+    display: block;
+    font-size: 10px;
+    color: #697586;
+    margin-top: 7px;
+    line-height: 1.5;
+}
+
+h2 {
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 23px;
+}
+
+.benefits {
+    display: grid;
+    gap: 12px;
+    text-align: left;
+}
+
+.benefit {
+    background: white;
+    border: 1px solid #e5eaf0;
+    border-radius: 14px;
+    padding: 16px 15px;
+    display: flex;
+    gap: 13px;
+    align-items: flex-start;
+    min-height: 70px;
+}
+
+.check {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #e7fbf4;
+    color: #00a77c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+}
+
+.benefit strong {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 3px;
+}
+
+.benefit p {
+    font-size: 12px;
+    color: #697586;
+    line-height: 1.45;
+    margin: 0;
+}
+
+.bottom-cta {
+    max-width: 430px;
+    margin: auto;
+    padding: 39px 20px 32px;
+}
+
+footer {
+    background: white;
+    border-top: 1px solid #e9edf2;
+    text-align: center;
+    padding: 30px 23px 24px;
+    color: #6d7785;
+}
+
+.footer-brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Noto Serif Devanagari', serif;
+    font-weight: 800;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.footer-brand img {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+}
+
+.disclaimer {
+    font-size: 12px;
+    line-height: 1.65;
+    margin-bottom: 13px;
+}
+
+.legal {
+    font-size: 10px;
+    line-height: 1.55;
+    font-style: italic;
+    color: #b0b8c2;
+    margin-bottom: 20px;
+}
+
+.agency {
+    border-top: 1px solid #edf0f4;
+    padding-top: 18px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+@media(min-width:600px) {
+    .hero, .bottom-cta {
+        max-width: 430px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+    <img src="logo.png" alt="Logo">
+    <div class="brand">
+HARISH GOWDA</div>
+</header>
+
+<main>
+
+<section class="hero">
+
+    <img class="main-logo" src="hg.png" alt="Trader Abhi">
+
+    <h1>HARISH GOWDA</h1>
+
+    <p class="subtitle">
+        Get exclusive updates and community access.
+    </p>
+
+    <a class="cta" href="https://t.me/YOUR_CHANNEL_LINK">
+        <span class="telegram">➤</span>
+        Join Free on Telegram
+    </a>
+
+    <p class="under-cta">
+        100% Free · No card required · Leave anytime
+    </p>
+
+    <p class="fineprint">
+        By continuing, you agree your information may be used for marketing purposes.
+    </p>
+
+    <div class="stats">
+
+        <div class="stat">
+            <strong>9.6K+</strong>
+            <span>MEMBERS</span>
+        </div>
+
+        <div class="stat">
+            <strong>Daily</strong>
+            <span>MARKET<br>UPDATES</span>
+        </div>
+
+        <div class="stat">
+            <strong>Free</strong>
+            <span>ALWAYS</span>
+        </div>
+
+    </div>
+
+    <h2>What you get inside</h2>
+
+    <div class="benefits">
+
+        <div class="benefit">
+            <span class="check">✓</span>
+            <div>
+                <strong>Daily market analysis</strong>
+                <p>Clear, jargon-free breakdowns every day.</p>
+            </div>
+        </div>
+
+        <div class="benefit">
+            <span class="check">✓</span>
+            <div>
+                <strong>Price-action setups</strong>
+                <p>Educational chart studies and key levels.</p>
+            </div>
+        </div>
+
+        <div class="benefit">
+            <span class="check">✓</span>
+            <div>
+                <strong>Risk-management lessons</strong>
+                <p>Learn position sizing and protecting capital.</p>
+            </div>
+        </div>
+
+        <div class="benefit">
+            <span class="check">✓</span>
+            <div>
+                <strong>Beginner friendly</strong>
+                <p>Start from basics, ask questions, learn at your pace.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<div class="bottom-cta">
+
+    <a class="cta" href="https://t.me/YOUR_CHANNEL_LINK">
+        <span class="telegram">➤</span>
+        Join Free on Telegram
+    </a>
+
+</div>
+
+</main>
+
+<footer>
+
+    <div class="footer-brand">
+        <img src="logo.png" alt="">
+        मराठी : TRADER ABHI
+    </div>
+
+    <p class="disclaimer">
+        For educational purposes only. Trading and Investing in financial markets involves risk, including possible loss of capital. Past performance is not indicative of future results. This is not financial advice.
+    </p>
+
+    <p class="legal">
+        Nexgrowth Agency is an independent advertising-technology provider — not affiliated with, endorsing, or responsible for this channel, its operator, or any content, offers, or outcomes shown. This site is also not affiliated with, endorsed by, or part of Meta Platforms, Inc.; Facebook®, or Telegram.
+    </p>
+
+    <div class="agency">
+        ➤ Ads managed by Nexgrowth Agency
+    </div>
+
+</footer>
+
+</body>
+</html>
